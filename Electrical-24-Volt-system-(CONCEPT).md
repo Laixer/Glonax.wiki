@@ -6,8 +6,10 @@ The solar panels must therefore produce 120 watts per hour to maintain balance. 
 
 A total of 150 watts (2*75 watts) of solar panels should be sufficient, but consideration must be given to low efficiency due to dust outdoors and the fact that the crane is currently still in the shed. Thus, two 150-watt solar panels seem a good starting point. The solar panels must be monocrystalline, as they are shock-resistant.
 
+**Schematic**
 ![image](https://github.com/Laixer/Glonax/assets/46600362/c8c6629a-25c0-449a-b1a1-4cd200c3ec29)
 
+**Shoppinglist**
 https://www.amazon.nl/gp/product/B087R3XD5Q/ref=ox_sc_act_image_1?smid=A3CIYN9YIXT16Y&th=1
 https://www.amazon.nl/gp/product/B0893Y9RCT/ref=ox_sc_act_image_2?smid=A17D2BRD4YMT0X&th=1
 https://www.amazon.nl/gp/product/B07TJTYBD3/ref=ox_sc_act_image_3?smid=A17D2BRD4YMT0X&th=1
