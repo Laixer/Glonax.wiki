@@ -5,3 +5,17 @@ The computers use about 5 amps when in operation, amounting to 120 amps per day,
 The solar panels must therefore produce 120 watts per hour to maintain balance. Most solar panels deliver 12-18 volts; however, 24 volts is necessary. Therefore, two solar panels in series are required. An MPPT (Maximum Power Point Tracker) is necessary to keep the dynamic voltage range constant at 24V and also ensures that the alternator current does not damage the solar panels and functions as a diode.
 
 A total of 150 watts (2*75 watts) of solar panels should be sufficient, but consideration must be given to low efficiency due to dust outdoors and the fact that the crane is currently still in the shed. Thus, two 150-watt solar panels seem a good starting point. The solar panels must be monocrystalline, as they are shock-resistant.
+
+![image](https://github.com/Laixer/Glonax/assets/46600362/c8c6629a-25c0-449a-b1a1-4cd200c3ec29)
+
+https://www.amazon.nl/gp/product/B087R3XD5Q/ref=ox_sc_act_image_1?smid=A3CIYN9YIXT16Y&th=1
+https://www.amazon.nl/gp/product/B0893Y9RCT/ref=ox_sc_act_image_2?smid=A17D2BRD4YMT0X&th=1
+https://www.amazon.nl/gp/product/B07TJTYBD3/ref=ox_sc_act_image_3?smid=A17D2BRD4YMT0X&th=1
+https://www.amazon.nl/gp/product/B075NQQRPD/ref=ox_sc_act_image_4?smid=A2YNPDDZ3G61BN&th=1
+https://www.amazon.nl/gp/product/B01IVODK5I/ref=ox_sc_act_image_5?smid=A1VGFUJY04H1Y1&th=1
+https://www.amazon.nl/gp/product/B019PSSRIY/ref=ox_sc_act_image_1?smid=A11CLZPI7407O3&psc=1
+
+
+
+
+
