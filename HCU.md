@@ -3,7 +3,7 @@
 # Pinout connector
 ![hcu_pinout](https://github.com/Laixer/Glonax/assets/46600362/9b84e5cd-23e7-4d97-ba28-301a559e46ca)
 
-The connector is a Deutsch [DRT series 64-pin connector.](https://www.te.com/en/product-DRC23-40PA-N012.html)
+The connector is a Deutsch DRC23-65PA https://www.te.com/en/product-DRC23-64PAA.html
 
 # Pinout to channels
 The pinout to channels on the HCU chip is as follows:
